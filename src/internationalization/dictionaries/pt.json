@@ -98,7 +98,7 @@
   },
   "ped": {
     "name": "Departamento **Pedagógico**",
-    "description": "O Departamento Pedagógico está encarregue de organizar atividades no âmbito didático, como sessões de estudo, palestras, workshops, entre outros, ajudando os alunos no seu estudo e promovendo o interesse pelas diversas áreas da Informática.",
+    "description": "O Departamento Pedagógico está encarregado de organizar atividades no âmbito didático, como sessões de estudo, palestras, workshops, entre outros, ajudando os alunos no seu estudo e promovendo o interesse pelas diversas áreas da Informática.",
     "short_description": "Encarregado de organizar atividades no âmbito didático, como sessões de estudo, palestras, workshops, entre outros.",
     "icon": "draw"
   },
