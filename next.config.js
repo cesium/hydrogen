@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 
 const nextConfig = {
+  output: "standalone",
   images: {
     remotePatterns: [
       {
@@ -9,7 +10,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "cdn.shopk.it",
+        hostname: "cdn-shopkit.com",
       },
     ],
   },
